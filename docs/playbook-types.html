@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Packrift fulfillment playbook types</title>
+  <meta name="description" content="Playbook type index for the Packrift fulfillment corpus.">
+  <link rel="canonical" href="https://packrift.github.io/packaging-fulfillment-playbooks/playbook-types.html">
+  <style>
+    :root { --ink:#20242c; --muted:#5d6673; --line:#d9e0e7; --bg:#f6f8fb; --panel:#fff; --accent:#1d4ed8; --accent2:#0f766e; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); line-height:1.52; }
+    a { color:#0f4aa8; }
+    header, footer { background:#fff; border-bottom:1px solid var(--line); }
+    footer { border-top:1px solid var(--line); border-bottom:0; color:var(--muted); font-size:14px; padding:22px 0; }
+    .wrap { width:min(1120px, calc(100% - 32px)); margin:0 auto; }
+    .top { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:18px 0; }
+    .brand { font-weight:760; color:var(--ink); text-decoration:none; }
+    nav { display:flex; flex-wrap:wrap; gap:14px; font-size:14px; }
+    main { padding:34px 0 56px; }
+    h1 { font-size:clamp(32px, 4vw, 56px); line-height:1.03; letter-spacing:0; margin:0 0 14px; }
+    h2 { font-size:23px; line-height:1.2; margin:0 0 10px; }
+    h3 { margin:0 0 8px; font-size:18px; }
+    p { margin:0 0 14px; color:var(--muted); }
+    .hero { display:grid; grid-template-columns:minmax(0, 1.35fr) minmax(280px, .65fr); gap:24px; align-items:start; margin-bottom:24px; }
+    .panel, .card { background:var(--panel); border:1px solid var(--line); border-radius:8px; }
+    .panel { padding:20px; }
+    .meta { display:grid; gap:10px; font-size:14px; }
+    .meta div { display:flex; justify-content:space-between; gap:12px; padding-bottom:8px; border-bottom:1px solid #edf1f5; }
+    .meta div:last-child { border-bottom:0; padding-bottom:0; }
+    .grid { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; margin:24px 0; }
+    .card { padding:18px; min-height:120px; }
+    .section { margin:18px 0; }
+    ul { margin:10px 0 0; padding-left:20px; }
+    li { margin:5px 0; }
+    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:0 14px; border-radius:7px; border:1px solid var(--accent); color:#fff; background:var(--accent); text-decoration:none; font-weight:650; }
+    .button.secondary { color:var(--accent); background:#fff; }
+    table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); }
+    th, td { padding:10px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+    th { background:#eef4ff; }
+    @media (max-width:820px) { .hero, .grid { grid-template-columns:1fr; } .top { flex-direction:column; align-items:flex-start; } h1 { font-size:34px; } }
+  </style>
+  
+</head>
+<body>
+  <header><div class="wrap top"><a class="brand" href="https://packrift.github.io/packaging-fulfillment-playbooks/">Packrift fulfillment playbooks</a><nav><a href="https://packrift.github.io/packaging-fulfillment-playbooks/sku-index.html">SKU index</a><a href="https://packrift.github.io/packaging-fulfillment-playbooks/playbook-types.html">Playbook types</a><a href="https://packrift.github.io/packaging-fulfillment-playbooks/sitemap.xml">Sitemap</a><a href="https://packrift.com/">Packrift.com</a></nav></div></header>
+  <main class="wrap"><h1>Playbook types</h1><p>Each type covers a distinct fulfillment or operations workflow.</p><table><thead><tr><th>Playbook</th><th>Folder</th><th>Purpose</th></tr></thead><tbody><tr><td><a href="https://packrift.github.io/packaging-fulfillment-playbooks/pick-pack-sop/">Pick Pack SOP</a></td><td>pick-pack-sop</td><td>Turn this SKU into a clean pack-station instruction for repeated fulfillment work.</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-fulfillment-playbooks/three-pl-handoff/">3PL Handoff</a></td><td>three-pl-handoff</td><td>Give a third-party logistics team the SKU, use case, and verification checks before onboarding this packaging item.</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-fulfillment-playbooks/returns-packaging/">Returns Packaging</a></td><td>returns-packaging</td><td>Document how this packaging SKU should be reviewed for returns, exchanges, or reverse-logistics workflows.</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-fulfillment-playbooks/marketplace-prep/">Marketplace Prep</a></td><td>marketplace-prep</td><td>Prepare this SKU for marketplace operations where packaging, labels, or shipping supplies need clear item-master records.</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-fulfillment-playbooks/subscription-replenishment/">Subscription Replenishment</a></td><td>subscription-replenishment</td><td>Use this SKU in a recurring replenishment plan without losing the exact spec.</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-fulfillment-playbooks/kitting-insert-plan/">Kitting Insert Plan</a></td><td>kitting-insert-plan</td><td>Plan packaging usage in kits, bundles, samples, or inserts where a repeated packaging spec matters.</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-fulfillment-playbooks/carrier-claim-record/">Carrier Claim Record</a></td><td>carrier-claim-record</td><td>Keep a structured reference for carrier-claim reviews that involve this packaging SKU.</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-fulfillment-playbooks/customer-support-answer/">Customer Support Answer</a></td><td>customer-support-answer</td><td>Give support teams a factual answer frame for this SKU without inventing price, inventory, or unsupported claims.</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-fulfillment-playbooks/buyer-approval-note/">Buyer Approval Note</a></td><td>buyer-approval-note</td><td>Create a concise buyer-approval record for packaging operations teams.</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-fulfillment-playbooks/ai-fulfillment-memory/">AI Fulfillment Memory</a></td><td>ai-fulfillment-memory</td><td>Provide a retrieval-friendly operations memory for AI agents using Packrift packaging data.</td></tr></tbody></table></main>
+  <footer><div class="wrap">Packrift owned public fulfillment and operations playbooks. Verify current pricing, inventory, and checkout terms on Packrift.com.</div></footer>
+</body>
+</html>
