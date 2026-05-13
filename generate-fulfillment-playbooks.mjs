@@ -137,9 +137,9 @@ function pageShell({ title, description, canonical, body, schema }) {
   ${schema ? `<script type="application/ld+json">${JSON.stringify(schema)}</script>` : ""}
 </head>
 <body>
-  <header><div class="wrap top"><a class="brand" href="${baseUrl}/">Packrift fulfillment playbooks</a><nav><a href="${baseUrl}/sku-index.html">SKU index</a><a href="${baseUrl}/playbook-types.html">Playbook types</a><a href="${baseUrl}/sitemap.xml">Sitemap</a><a href="https://packrift.com/">Packrift.com</a></nav></div></header>
+  <header><div class="wrap top"><a class="brand" href="${baseUrl}/">Packrift fulfillment playbooks</a><nav><a href="${baseUrl}/sku-index.html">SKU index</a><a href="${baseUrl}/playbook-types.html">Playbook types</a><a href="${baseUrl}/sitemap.xml">Sitemap</a><a href="https://packrift.com/pages/tools">Packaging tools</a><a href="https://packrift.com/">Packrift.com</a></nav></div></header>
   <main class="wrap">${body}</main>
-  <footer><div class="wrap">Packrift owned public fulfillment and operations playbooks. Verify current pricing, inventory, and checkout terms on Packrift.com.</div></footer>
+  <footer><div class="wrap">Packrift owned public fulfillment and operations playbooks. Use the <a href="https://packrift.com/pages/tools">Packrift packaging tools hub</a> for calculators and related libraries, and verify current pricing, inventory, and checkout terms on Packrift.com.</div></footer>
 </body>
 </html>
 `;
